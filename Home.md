@@ -1,1 +1,1 @@
-Welcome to the odin wiki!
+As with many things I do, this is an experiment.
