@@ -34,4 +34,4 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 
 # Goals
 
-Start playing on keyboard, backing track - i.e. midi outs - spins up without touching phone / computer.  Do not expect an android app with lots of knobs, it'll be pretty much a black box pointed at some externalised configuration.   I have enough physical knobs on my gear that I do not what to be touching my phone during a performance.
+Start playing on keyboard, backing track - i.e. midi outs - spins up without touching phone / computer.  Do not expect an android app with lots of knobs, it'll be pretty much a black box pointed at some externalised configuration.   I have enough physical knobs on my gear, but I do not what to be touching my phone during a performance.
