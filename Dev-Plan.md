@@ -2,8 +2,8 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 
 # Dev Plan
 
+* Test custom sound bank and sound quality via Raspberry pi
 * Get code metrics / code quality tools in place.
-* Connect control window client to odin server
 * Report midi in
 * On Android report midi in to remote document - something on google drive ? ... need to be able to analyse logs, perhaps there's a good standard way of dumping logs quickly to read on computer.
 * Trigger something (simple) off midi in
