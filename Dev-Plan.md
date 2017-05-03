@@ -9,7 +9,7 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 * On Android report midi in to remote document - something on google drive ? ... need to be able to analyse logs, perhaps there's a good standard way of dumping logs quickly to read on computer.
 * Trigger something (simple) off midi in
 * Instrument module - to support custom control of instruments, e.g. lead 4
-* Control window output of "." for every fixed reporting time period without any output e.g. 1 sec, 1 for every heartbeat received from.
+* Output visual of sequencer via web interface
 
 # Feature DONE
 
