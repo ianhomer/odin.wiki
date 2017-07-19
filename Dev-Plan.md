@@ -12,6 +12,7 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 # Feature Push
 
 * Create ear training mode - Odin plays a few notes, keyboard player needs to repeat to get reward.
+* Rendering music sequence using VexFlow - http://www.vexflow.com/
 * Report midi in messages and display in web console
 * Externalise configuration - e.g. write beats in a text file readable by the Android app and the server.
 * Change BPM on the fly
