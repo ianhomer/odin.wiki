@@ -1,15 +1,6 @@
-Odin is in an exploratory mode at the moment.   When it does something of value, does it seamlessly and feels beautiful I will make a cut.  My general dev direction is ...
+Odin is in an exploratory mode at the moment.   When it does something of value, does it seamlessly and feels beautiful I will make a cut.  General direction is ...
 
 # Dev Plan
-
-* Test custom sound bank and sound quality via Raspberry pi
-* Connect to multiple MIDI devices, e.g. samples from local custom sound bank and external synth.
-* Get code metrics / code quality tools in place.
-* Report midi in
-* On Android report midi in to remote document - something on google drive ? ... need to be able to analyse logs, perhaps there's a good standard way of dumping logs quickly to read on computer.
-* Trigger something (simple) off midi in
-* Instrument module - to support custom control of instruments, e.g. lead 4
-* Output visual of sequencer via web interface
 
 # Feature DONE
 
@@ -20,6 +11,7 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 
 # Feature Push
 
+* Create ear training mode - Odin plays a few notes, keyboard player needs to repeat to get reward.
 * Report key from midi in
 * Externalise configuration - e.g. write beats in a text file readable by the Android app and the server.
 * Change BPM on the fly
@@ -32,7 +24,18 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 * Report instrument knob positions - e.g. configuration for a given instrument on lead 4
 * Configure instrument knobs - e.g. spin up a full instrument on lead 4
 
-# Internal Requirements
+# Technical Tasks
+
+* Test custom sound bank and sound quality via Raspberry pi
+* Connect to multiple MIDI devices, e.g. samples from local custom sound bank and external synth.
+* Get code metrics / code quality tools in place.
+* Report midi in
+* On Android report midi in to remote document - something on google drive ? ... need to be able to analyse logs, perhaps there's a good standard way of dumping logs quickly to read on computer.
+* Trigger something (simple) off midi in
+* Instrument module - to support custom control of instruments, e.g. lead 4
+* Output visual of sequencer via web interface
+
+# Build Requirements
 
 * Provide JavaScript test coverage - mocha chai JSDOM
 * Enable Karma / Sonar analysis 
