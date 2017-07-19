@@ -12,7 +12,7 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 # Feature Push
 
 * Create ear training mode - Odin plays a few notes, keyboard player needs to repeat to get reward.
-* Report key from midi in
+* Report midi in messages and display in web console
 * Externalise configuration - e.g. write beats in a text file readable by the Android app and the server.
 * Change BPM on the fly
 * Velocity control - map curve onto bar for given beat
@@ -23,13 +23,13 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 * Trigger cadences based on midi notes - e.g. start drum beats if "a, b, c" pressed together ; if "a, b, d" pressed in sequence
 * Report instrument knob positions - e.g. configuration for a given instrument on lead 4
 * Configure instrument knobs - e.g. spin up a full instrument on lead 4
+* When percussion track being managed in console use general MIDI percussion names instead of numeric notes https://en.wikipedia.org/wiki/General_MIDI#Percussion
 
 # Technical Tasks
 
 * Test custom sound bank and sound quality via Raspberry pi
 * Connect to multiple MIDI devices, e.g. samples from local custom sound bank and external synth.
 * Get code metrics / code quality tools in place.
-* Report midi in
 * On Android report midi in to remote document - something on google drive ? ... need to be able to analyse logs, perhaps there's a good standard way of dumping logs quickly to read on computer.
 * Trigger something (simple) off midi in
 * Instrument module - to support custom control of instruments, e.g. lead 4
