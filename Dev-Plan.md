@@ -32,6 +32,13 @@ Odin is in an exploratory mode at the moment.   When it does something of value,
 * Report instrument knob positions - e.g. configuration for a given instrument on lead 4
 * Configure instrument knobs - e.g. spin up a full instrument on lead 4
 
+# Internal Requirements
+
+* Provide JavaScript test coverage - mocha chai JSDOM
+* Enable Karma / Sonar analysis 
+* JavaScript code format in IDEA - reformat code should sort code out
+* Auto add copyright header at top of *.js files
+
 # Goals
 
 Start playing on keyboard, backing track - i.e. midi outs - spins up without touching phone / computer.  Do not expect an android app with lots of knobs, it'll be pretty much a black box pointed at some externalised configuration.   I have enough physical knobs on my gear, so I do not what to be touching my phone during a performance.
